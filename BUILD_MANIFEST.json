@@ -1,0 +1,43 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "930fe8b01bd8687eed5b85c8f9e13ce04f19053f0334d353061ee6599057bc22",
+    "references/capabilities/boundary-decision.md": "7eacc120f45bb12fa45bb60d7152094ff992043c7c5bd6b3158383d1a4db4ef5",
+    "references/capabilities/business-rule-layering.md": "64882dccb63227166a2dbd4beceb74fdf72e13636ef3a6bbbe43139fe07ba13f",
+    "references/capabilities/component-cohesion.md": "25b1b306354cb027ff3a065ae45107eb82a9cd86e089ae52eafd4d603d5ce93c",
+    "references/capabilities/component-coupling-metrics.md": "efd9bd445410d7700c331c8515d8bfcf9c436801e52f43e33543ae6069f410c4",
+    "references/capabilities/contract-design.md": "8cca9b88298ec0847162df0750c90f7601edc034cc1d28503a2afd202a5262e1",
+    "references/capabilities/dependency-rule.md": "e3dd95eecb5113810fcb01d9fc07d7a367961ad6b1ab72d16b4b6a8937ee6507",
+    "references/capabilities/detail-isolation.md": "03864976317facbfc7790d84028cc3d6c35df6c3be382dbf01ea4049f9081efa",
+    "references/capabilities/embedded-hal.md": "871bed078f124398259abfc926ed8f1dd2646e91a32f8ef73fd86b22532885a0",
+    "references/capabilities/humble-object-presenter.md": "ba670394db4a7503aba6e5e47f54fca77b07184a12db1d1be082682b99d46881",
+    "references/capabilities/package-structure.md": "7655d9486f7e201227d569a87be2836dde7f07be1e25f92603a94cf56cf20b13",
+    "references/capabilities/service-decoupling-fallacy.md": "012a98775f60998d0a8d00cf7b100b3c0888ea824cff1136ab9221e930859670",
+    "references/capabilities/srp-actor-split.md": "c6c1addfa17c5ccf9dbf52e1d4a55bc53fa344276300723bbb679387975c7607",
+    "references/capabilities/test-boundary.md": "0669bc511f7c81418d9e8d096f74378f870e0e89bcb0065a73d3e0ec5fa2085d",
+    "references/capability-index.md": "48a55790f812e6ef49ee5275622e002ae247920f07b117ffe1005caa66788ecf",
+    "references/cheatsheet.md": "f099aa543b4a2910908ad94d0625e23b66ec170864ff351dbac59ea7899da2a3",
+    "references/glossary.md": "49f1b736c8b69e0592a5222a61212174b630bf62e88995eaf960e12ccb87ecd8",
+    "references/overview.md": "25dddb84f6e279e13c0db7cfc5a8a1d25267e79e8025130202b579b180bc3a5a"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.clean-architecture",
+  "bundle_sha256": "1d328842f3530cfd883b2ce3ef1947e58996428d3b62ca07eecec76253e98c52",
+  "variant": "single",
+  "run_id": "run-20261129-113003-f691e0",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 6,
+    "capability_count": 13,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 6 个晋级 Skill，共 7 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}
